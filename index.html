@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Colorful Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI';
+            margin: 0;
+            background: linear-gradient(to right, green, blue);
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0,0,0,0.6);
+            color: white;
+        }
+
+        header img {
+            width: 120px;
+            border-radius: 80%;
+            border: 4px solid white;
+        }
+
+        nav {
+            text-align: center;
+            background: #ff7eb3;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            margin: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+      div{
+        section {
+            margin: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+      }
+
+        h2 {
+            color: #6a11cb;
+        }
+
+        .projects img {
+            width: 100px;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #2575fc;
+            color: white;
+        }
+
+        td, th {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        tr:hover {
+            background: #f2f2f2;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input, textarea {
+            margin: 8px 0;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+
+        input[type="submit"] {
+            background: #ff7eb3;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background: #ff4e91;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: black;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="https://via.placeholder.com/120" alt="Profile">
+    <h1>Jasmeet Kaur</h1>
+    <p>Creative Web Developer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div id="about">
+    <h2>About Me</h2>
+    <p>Hello! I love designing colorful websites using HTML & CSS.</p>
+    <p>Visit my favorite site:
+        <a href="https://www.google.com" target="_blank">Click Here</a>
+    </p>
+</s>
+
+<section id="projects" class="projects">
+    <h2>My Projects</h2>
+
+    <table>
+        <tr>
+            <th>Image</th>
+            <th>Project</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td><img src="https://via.placeholder.com/100"></td>
+            <td>Typing Game</td>
+            <td>Fun typing game made in Scratch</td>
+        </tr>
+
+        <tr>
+            <td><img src="https://via.placeholder.com/100"></td>
+            <td>Color Mixer</td>
+            <td>Mix colors interactively</td>
+        </tr>
+
+        <tr>
+            <td><img src="https://via.placeholder.com/100"></td>
+            <td>Math Quiz</td>
+            <td>Solve math problems</td>
+        </tr>
+    </table>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <input type="submit" value="Send Message">
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Jasmeet Kaur | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
